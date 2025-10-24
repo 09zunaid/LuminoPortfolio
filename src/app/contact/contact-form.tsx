@@ -18,24 +18,7 @@ import {
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-
-const formSchema = z.object({
-  name: z.string().min(2, {
-    message: "Name must be at least 2 characters.",
-  }),
-  email: z.string().email({
-    message: "Please enter a valid email address.",
-  }),
-  message: z.string().min(10, {
-    message: "Message must be at least 10 characters.",
-  }),
-});
-
-async function handleFormSubmit(data: z.infer<typeof formSchema>) {
-    "use server";
-    console.log("New contact form submission:", data);
-    // Here you would typically send an email or save to a database.
-}
+import { handleFormSubmit, formSchema } from "./actions";
 
 export function ContactForm() {
   const { toast } = useToast();
