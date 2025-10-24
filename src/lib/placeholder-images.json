@@ -1,3 +1,205 @@
-{
-  "placeholderImages": []
-}
+[
+  {
+    "id": "home-hero",
+    "src": "https://picsum.photos/seed/hero42/1920/1080",
+    "alt": "A stunning mountain range at sunset",
+    "hint": "mountain sunset",
+    "category": "hero"
+  },
+  {
+    "id": "about-portrait",
+    "src": "https://picsum.photos/seed/photographer/600/800",
+    "alt": "Professional headshot of the photographer",
+    "hint": "professional portrait",
+    "category": "about"
+  },
+  {
+    "id": "portraits-1",
+    "src": "https://picsum.photos/seed/portrait1/600/800",
+    "alt": "A smiling woman in a sunlit field",
+    "hint": "woman portrait",
+    "category": "portraits"
+  },
+  {
+    "id": "portraits-2",
+    "src": "https://picsum.photos/seed/portrait2/600/800",
+    "alt": "A man in a cityscape at night",
+    "hint": "man city",
+    "category": "portraits"
+  },
+  {
+    "id": "portraits-3",
+    "src": "https://picsum.photos/seed/portrait3/600/800",
+    "alt": "A child laughing in a park",
+    "hint": "child park",
+    "category": "portraits"
+  },
+  {
+    "id": "portraits-4",
+    "src": "https://picsum.photos/seed/portrait4/600/800",
+    "alt": "An elderly person with expressive eyes",
+    "hint": "elderly person",
+    "category": "portraits"
+  },
+  {
+    "id": "portraits-5",
+    "src": "https://picsum.photos/seed/portrait5/600/800",
+    "alt": "A couple sharing a moment together",
+    "hint": "couple love",
+    "category": "portraits"
+  },
+  {
+    "id": "portraits-6",
+    "src": "https://picsum.photos/seed/portrait6/600/800",
+    "alt": "A formal business portrait",
+    "hint": "business portrait",
+    "category": "portraits"
+  },
+  {
+    "id": "landscape-1",
+    "src": "https://picsum.photos/seed/landscape1/800/600",
+    "alt": "A serene beach at sunrise",
+    "hint": "beach sunrise",
+    "category": "landscape"
+  },
+  {
+    "id": "landscape-2",
+    "src": "https://picsum.photos/seed/landscape2/800/600",
+    "alt": "A dense forest with light rays shining through",
+    "hint": "forest light",
+    "category": "landscape"
+  },
+  {
+    "id": "landscape-3",
+    "src": "https://picsum.photos/seed/landscape3/800/600",
+    "alt": "Snow-capped mountains under a clear blue sky",
+    "hint": "snowy mountains",
+    "category": "landscape"
+  },
+  {
+    "id": "landscape-4",
+    "src": "https://picsum.photos/seed/landscape4/800/600",
+    "alt": "A vast desert with sand dunes",
+    "hint": "desert dunes",
+    "category": "landscape"
+  },
+  {
+    "id": "landscape-5",
+    "src": "https://picsum.photos/seed/landscape5/800/600",
+    "alt": "A tranquil lake reflecting the surrounding trees",
+    "hint": "lake reflection",
+    "category": "landscape"
+  },
+  {
+    "id": "landscape-6",
+    "src": "https://picsum.photos/seed/landscape6/800/600",
+    "alt": "A vibrant cityscape at dusk",
+    "hint": "cityscape dusk",
+    "category": "landscape"
+  },
+  {
+    "id": "events-1",
+    "src": "https://picsum.photos/seed/event1/800/600",
+    "alt": "A couple getting married at an outdoor ceremony",
+    "hint": "wedding ceremony",
+    "category": "events"
+  },
+  {
+    "id": "events-2",
+    "src": "https://picsum.photos/seed/event2/800/600",
+    "alt": "A crowd at a music concert",
+    "hint": "music concert",
+    "category": "events"
+  },
+  {
+    "id": "events-3",
+    "src": "https://picsum.photos/seed/event3/800/600",
+    "alt": "A corporate conference with many attendees",
+    "hint": "corporate conference",
+    "category": "events"
+  },
+  {
+    "id": "events-4",
+    "src": "https://picsum.photos/seed/event4/800/600",
+    "alt": "A birthday party with cake and candles",
+    "hint": "birthday party",
+    "category": "events"
+  },
+  {
+    "id": "events-5",
+    "src": "https://picsum.photos/seed/event5/800/600",
+    "alt": "People celebrating at a festival",
+    "hint": "festival celebration",
+    "category": "events"
+  },
+  {
+    "id": "events-6",
+    "src": "https://picsum.photos/seed/event6/800/600",
+    "alt": "A speaker presenting on a stage",
+    "hint": "public speaking",
+    "category": "events"
+  },
+  {
+    "id": "creative-1",
+    "src": "https://picsum.photos/seed/creative1/600/800",
+    "alt": "An abstract long-exposure light trail photograph",
+    "hint": "light trails",
+    "category": "creative"
+  },
+  {
+    "id": "creative-2",
+    "src": "https://picsum.photos/seed/creative2/600/800",
+    "alt": "A conceptual photo with a person and a mirror",
+    "hint": "mirror reflection",
+    "category": "creative"
+  },
+  {
+    "id": "creative-3",
+    "src": "https://picsum.photos/seed/creative3/600/800",
+    "alt": "A double exposure of a person and a forest",
+    "hint": "double exposure",
+    "category": "creative"
+  },
+  {
+    "id": "creative-4",
+    "src": "https://picsum.photos/seed/creative4/600/800",
+    "alt": "A macro shot of a water droplet",
+    "hint": "macro droplet",
+    "category": "creative"
+  },
+  {
+    "id": "creative-5",
+    "src": "https://picsum.photos/seed/creative5/600/800",
+    "alt": "An experimental photo using prisms and light",
+    "hint": "prism light",
+    "category": "creative"
+  },
+  {
+    "id": "creative-6",
+    "src": "https://picsum.photos/seed/creative6/600/800",
+    "alt": "A surreal composite image",
+    "hint": "surreal composite",
+    "category": "creative"
+  },
+  {
+    "id": "blog-1-img",
+    "src": "https://picsum.photos/seed/blog1/800/450",
+    "alt": "A camera on a tripod facing a mountain",
+    "hint": "camera gear",
+    "category": "blog"
+  },
+  {
+    "id": "blog-2-img",
+    "src": "https://picsum.photos/seed/blog2/800/450",
+    "alt": "A person editing photos on a computer",
+    "hint": "photo editing",
+    "category": "blog"
+  },
+  {
+    "id": "blog-3-img",
+    "src": "https://picsum.photos/seed/blog3/800/450",
+    "alt": "A close-up of a vintage camera lens",
+    "hint": "vintage camera",
+    "category": "blog"
+  }
+]
