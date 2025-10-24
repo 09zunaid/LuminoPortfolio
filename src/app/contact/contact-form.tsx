@@ -18,7 +18,8 @@ import {
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { handleFormSubmit, formSchema } from "./actions";
+import { handleFormSubmit } from "./actions";
+import { formSchema } from "@/lib/schemas";
 
 export function ContactForm() {
   const { toast } = useToast();
