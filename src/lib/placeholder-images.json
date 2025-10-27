@@ -7,6 +7,13 @@
     "category": "hero"
   },
   {
+    "id": "parallax-bg",
+    "src": "https://picsum.photos/seed/parallaxbg/1920/1080",
+    "alt": "Abstract background image for parallax effect",
+    "hint": "abstract texture",
+    "category": "hero"
+  },
+  {
     "id": "about-portrait",
     "src": "https://picsum.photos/seed/photographer/600/800",
     "alt": "Professional headshot of the photographer",

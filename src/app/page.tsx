@@ -7,6 +7,7 @@ import { ArrowRight, Camera } from 'lucide-react';
 
 export default function Home() {
   const homeHeroImage = portfolioImages.find(img => img.id === 'home-hero');
+  const parallaxImage = portfolioImages.find(img => img.id === 'parallax-bg');
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -79,12 +80,15 @@ export default function Home() {
       </section>
 
       {/* Parallax Divider */}
-      <section 
-        className="h-64 bg-gray-500 parallax"
-        style={{ backgroundImage: `url('https://picsum.photos/seed/parallaxbg/1920/1080')` }}
-        aria-hidden="true"
-      ></section>
-      
+      {parallaxImage && (
+        <section
+          className="h-64 bg-gray-500 parallax"
+          style={{ backgroundImage: `url('${parallaxImage.src}')` }}
+          aria-hidden="true"
+          data-ai-hint={parallaxImage.hint}
+        ></section>
+      )}
+
       {/* Call to Action */}
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4 text-center">
